@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="boundingboxmod"
+version="1.0.0"
+displayName="Bounding Box Mod"
+authors="YourName"
+description='''Renders a red bounding box for testing.'''
